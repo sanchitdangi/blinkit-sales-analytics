@@ -1,0 +1,43 @@
+# Power BI files
+*.pbi
+*.pbitemplates
+*.pbix.bak
+*_cache/
+
+# Power BI Desktop backup files
+*.pbix~
+
+# Power BI Desktop lock files
+*.pbix.lck
+
+# VS Code extensions
+.vscode/
+*.code-workspace
+
+# Operating System
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Python (if used for analysis)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+venv/
+env/
+.venv
+
+# IDE
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+
+# OS artifacts
+.env
+.env.local
+credentials.json
